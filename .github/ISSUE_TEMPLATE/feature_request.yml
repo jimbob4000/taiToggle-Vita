@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an idea or improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the feature and how you'd use it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: The problem it solves, or what you can't do today.
+  - type: input
+    id: plugins
+    attributes:
+      label: Plugins involved
+      description: If it's about particular plugins, which ones?
+      placeholder: shellbat.suprx, PSVshell.skprx

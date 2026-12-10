@@ -1,0 +1,64 @@
+name: Bug report
+description: Something isn't working as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! taiToggle only adds or removes the `#` at the start of a plugin's line, so your tai config is the most useful thing to attach.
+
+        **Getting the files off your Vita:** use VitaShell's FTP (press SELECT) or USB mode, then drag the `.txt` files into the boxes below.
+
+        **If the Vita doesn't start properly** after a change, hold **L** while powering on to start without plugins, then switch the plugin back or copy `config_taiToggle_backup.txt` over the tai config.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead? Include any message the app showed.
+      placeholder: I switched off shellbat.suprx and saved, but after restarting it was still loaded.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which plugins you switched on or off, and what you did after saving (restart, open an app...).
+      placeholder: |
+        1. Open taiToggle
+        2. Switch off shellbat.suprx (*main)
+        3. Press Square, then Yes, then restart
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: From the VPK you installed, for example taiToggle-1.0.0.vpk.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware
+      placeholder: "3.65"
+    validations:
+      required: true
+  - type: textarea
+    id: tai
+    attributes:
+      label: tai config
+      description: |
+        Attach the tai config shown at the top right of the app: `ux0:tai/config.txt` if you have one, otherwise `ur0:tai/config.txt`.
+        If the problem came after saving, also attach `config_taiToggle_backup.txt` from the same folder: it's the file as it was before your last save.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I restarted the Vita after saving (changes only apply after a restart).
+          required: true
+        - label: The problem is with taiToggle, not with a plugin it switched on or off. Problems with a plugin itself belong with that plugin's author.
+          required: true
