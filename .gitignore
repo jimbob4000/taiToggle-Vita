@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Build output
+build/
+build-vita/
+*.elf
+*.velf
+*.vpk
+*.o
+*.dSYM/
+
+# Release output (release.sh)
+dist/
+
+# Personal Vita data: copies of the real tai config, screenshots from testing
+install/
+logs/
+
+# The supplied artwork before it was re-saved for the Vita
+artwork_src/
