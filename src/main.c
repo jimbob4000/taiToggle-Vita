@@ -537,6 +537,8 @@ static void draw_list(void) {
   footer(left, h, 4);
   if (c || reboot_needed) /* the footer text in yellow, drawn again on top */
     text(24, H - 16, C_YELLOW, TEXT_S, left);
+  /* the version, after the footer text, for bug reports */
+  text(24 + text_w(TEXT_S, left) + 28, H - 16, C_OFF_ID, TEXT_S, "v" APP_VERSION);
 }
 
 static void details(void) {

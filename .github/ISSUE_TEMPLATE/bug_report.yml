@@ -33,7 +33,7 @@ body:
     id: version
     attributes:
       label: Version
-      description: From the VPK you installed, for example taiToggle-1.0.0.vpk.
+      description: Shown at the bottom left of the taiToggle app, after the plugin count.
       placeholder: 1.0.0
     validations:
       required: true
