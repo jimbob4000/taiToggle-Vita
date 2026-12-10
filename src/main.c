@@ -518,12 +518,12 @@ static void draw_list(void) {
     snprintf(right, sizeof(right), "%s%s", p->essential ? (on ? "essential   " : "essential, off   ") : "",
              rows[r].sections);
     int rw = text_w(TEXT_S, right);
-    text(W - 34 - rw, y + BASE, bright ? C_ON_ID : C_OFF_ID, TEXT_S, right);
+    text(W - 24 - rw, y + BASE, bright ? C_ON_ID : C_OFF_ID, TEXT_S, right);
     if (changed)
-      vita2d_draw_fill_circle(W - 34 - rw - 16, y + BASE - 7, 5, C_YELLOW);
+      vita2d_draw_fill_circle(W - 24 - rw - 16, y + BASE - 7, 5, C_YELLOW);
     /* a kernel plugin outside *KERNEL (or a user one under it) won't load */
     unsigned nc = p->kernel != p->section_kernel ? C_YELLOW : bright ? C_WHITE : C_OFF;
-    text(68, y + BASE, nc, TEXT_S, fit(tai_basename(p->path), TEXT_S, W - 34 - rw - 68 - 40));
+    text(68, y + BASE, nc, TEXT_S, fit(tai_basename(p->path), TEXT_S, W - 24 - rw - 68 - 40));
   }
   char left[96];
   int c = changes();
