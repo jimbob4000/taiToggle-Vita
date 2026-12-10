@@ -171,7 +171,7 @@ static void row_bg(int i, int sel) {
     vita2d_draw_rectangle(12, y, W - 24, ROW_H - 4, C_SEL);
     vita2d_draw_rectangle(12, y, 5, ROW_H - 4, C_ACCENT);
   } else if (i + 1 != sel) {
-    vita2d_draw_rectangle(34, y + ROW_H - 2, W - 68, 1, C_LINE);
+    vita2d_draw_rectangle(34, y + ROW_H - 2, W - 58, 1, C_LINE); /* to W - 24, the text's right edge */
   }
 }
 
